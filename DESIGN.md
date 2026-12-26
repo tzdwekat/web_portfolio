@@ -1,27 +1,31 @@
 ---
 name: Tariq Dwekat portfolio
 colors:
-  white: "#ffffff"
-  ink: "#111a16"
-  muted: "#526059"
-  line: "#dbe2de"
-  green: "#0b5d41"
-  green-deep: "#08452f"
-  green-wash: "#e8f2ed"
-  on-green: "#cfe5da"
+  lapis: "#1b2f7a"
+  lapis-deep: "#101c4f"
+  gold: "#eebc4b"
+  gold-deep: "#a86f12"
+  vermilion: "#a32a1c"
+  verdigris: "#0f5a50"
+  ochre: "#e3a636"
+  plum: "#54204a"
+  marble: "#e4eaf1"
+  ink: "#171a33"
+  pale: "#f3f6fb"
 typography:
-  family: Schibsted Grotesk (variable, self-hosted in assets/fonts)
-rounded:
-  control: 8px
-  photo: 12px
+  display: Alegreya (variable, self-hosted)
+  body: Alegreya Sans (400 and 700, self-hosted)
 ---
 
 # Design
 
-The conventional engineer portfolio, chosen on purpose and executed cleanly: white ground, one green, a portrait, a short pitch, then work in reverse chronological order.
+A Renaissance palazzo the visitor walks through, in fresco pigments rather than parchment.
 
-- **Colour:** green is the only accent. It marks the job title, links, buttons and bullets, and fills the contact section that closes the page. Secondary text is `muted` on white and `on-green` on green.
-- **Type:** one family. Hierarchy comes from size and weight. Large headings are tightened to at most -0.035em. Body text stays within 44rem.
-- **Layout:** 1120px page. Work rows put dates and place in a side column, which moves above the company name below 640px. Skills are a definition list, not tags.
-- **Motion:** the portrait opens once on load. Nothing else animates in, and reduced-motion settings are respected.
-- **Avoid:** a second accent, card grids for work, labels above headings, large standalone statistics.
+- **The hall:** a canvas drawn in one-point perspective by projecting real 3D points. Scrolling walks the visitor to the portrait, and the pointer shifts the viewpoint slightly. The pitch, resume and email stay on screen throughout.
+- **The machines:** each job has its own colour field and an inked SVG machine that explains one result from that job: a gear train, an armillary sphere, an aqueduct and a self-turning hourglass. They run with scrolling and spin when pressed. A new job needs a new machine and a new colour.
+- **Skills:** glazed terracotta roundels with fruit garlands, after the guild emblems of Florence.
+- **Videos:** gold frames on red damask. **Contact:** a letter with a wax seal that copies the email address.
+- **Type:** Alegreya for headings and machine captions, Alegreya Sans for everything read at length.
+- **Copy:** plain modern English. The theme lives in the pictures, never in mock-antique wording.
+- **Motion:** with reduced motion set, the hall is one still screen and machines move only in single steps when pressed.
+- **Avoid:** cream parchment, distressed textures, real paintings as decoration, and altering the portrait beyond framing it.
