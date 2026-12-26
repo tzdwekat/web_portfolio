@@ -91,11 +91,16 @@ button { font: inherit; color: inherit; }
 
 /* Skills */
 .skills { padding-block: var(--section); }
-.skill-list { margin-top: clamp(2rem, 5vw, 4rem); border-bottom: 1px solid var(--rule); }
-.skill-list > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 0.2rem 2rem; align-items: baseline; padding-block: 1.35rem; border-top: 1px solid var(--rule); }
+figure { margin: 0; }
+.skills .wrap { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 5.5rem); align-items: start; }
+.painting { position: sticky; top: 5.5rem; }
+.painting img { width: 100%; height: auto; }
+.painting figcaption { margin-top: 0.9rem; font-size: 1.1875rem; line-height: 1.35; color: var(--ink-dim); text-wrap: pretty; }
+.skill-list { margin-top: clamp(1.5rem, 3vw, 2.5rem); border-bottom: 1px solid var(--rule); }
+.skill-list > div { display: grid; gap: 0.25rem; padding-block: 1.1rem; border-top: 1px solid var(--rule); }
 .skill-list dt { font-size: clamp(1.625rem, 3vw, 2.25rem); line-height: 1.15; letter-spacing: -0.015em; }
 .skill-list dd { margin: 0; }
-.learning { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 2rem; margin-top: clamp(2.5rem, 6vw, 4.5rem); }
+.learning { display: grid; gap: 1.75rem; margin-top: clamp(2.5rem, 6vw, 4.5rem); }
 .learning h3 { font-size: clamp(1.625rem, 3vw, 2.25rem); letter-spacing: -0.015em; margin-bottom: 0.7rem; }
 
 /* Videos */
@@ -115,17 +120,20 @@ button { font: inherit; color: inherit; }
 .video-status { margin-top: 2rem; }
 
 /* Contact */
-.contact { background: var(--night); color: var(--chalk); padding-block: var(--section) 2rem; }
+.contact { background: var(--night); color: var(--chalk); padding-bottom: 2rem; }
+.hands { width: 100%; height: clamp(12rem, 28.4vw, 34rem); object-fit: cover; object-position: 54% 50%; }
+.contact h2 { margin-top: clamp(3rem, 7vw, 6rem); }
 .contact p { margin-top: 1.2rem; font-size: 1.5rem; line-height: 1.35; max-width: 32rem; color: var(--chalk-dim); text-wrap: balance; }
 .contact-line { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 2rem; margin-top: 2.5rem; }
 .contact-email { font-size: clamp(1.75rem, 5vw, 3.5rem); line-height: 1.15; letter-spacing: -0.02em; }
 .contact-links { display: flex; flex-wrap: wrap; gap: 0.25rem 2.25rem; margin-top: clamp(3rem, 7vw, 5.5rem); }
 .contact-links a { display: block; padding-block: 0.5rem; }
-.contact small { display: block; margin-top: 1.5rem; font-size: 1.0625rem; color: var(--chalk-dim); }
+.contact small { display: block; max-width: 46rem; margin-top: 1rem; font-size: 1.0625rem; color: var(--chalk-dim); }
 
 @media (max-width: 860px) {
     .plinth .wrap { flex-direction: column; align-items: flex-start; }
-    .job .wrap, .job:nth-of-type(even) .wrap { grid-template-columns: minmax(0, 1fr); }
+    .job .wrap, .job:nth-of-type(even) .wrap, .skills .wrap { grid-template-columns: minmax(0, 1fr); }
+    .painting { position: static; }
     .job:nth-of-type(even) .machine-box { order: 0; }
     .machine { max-width: 24rem; margin-inline: auto; }
 }
@@ -137,7 +145,7 @@ button { font: inherit; color: inherit; }
     .plinth { padding-block: 1.1rem 1.25rem; }
     .plinth p { font-size: 1.125rem; line-height: 1.3; }
     .button { padding-inline: 1.15rem; }
-    .skill-list > div, .learning, .video-list { grid-template-columns: minmax(0, 1fr); }
+    .video-list { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 360px) {
     .hall-title { top: 4.2rem; }
@@ -184,7 +192,7 @@ button { font: inherit; color: inherit; }
     <section class="hall" id="hall">
         <div class="hall-stage">
             <canvas id="hallCanvas" aria-hidden="true"></canvas>
-            <div class="portrait" id="portrait"><img src="assets/portrait.jpg" width="694" height="867" alt="Portrait of Tariq Dwekat, framed at the end of a vaulted hall" fetchpriority="high"></div>
+            <div class="portrait" id="portrait"><img src="assets/portrait.jpg" width="694" height="867" alt="Portrait of Tariq Dwekat, framed on an easel beneath Raphael’s School of Athens" fetchpriority="high"></div>
             <div class="hall-title" id="hallTitle">
                 <h1>Tariq Dwekat <span>Forward Deployed Engineer</span></h1>
             </div>
@@ -259,6 +267,11 @@ button { font: inherit; color: inherit; }
 
     <section class="skills" id="skills">
         <div class="wrap">
+            <figure class="painting">
+                <img src="assets/art/ambassadors.webp" width="1400" height="1380" loading="lazy" alt="Two richly dressed men stand either side of a tall table covered in globes, sundials, books and a lute">
+                <figcaption>Hans Holbein, The Ambassadors, 1533. Two envoys, and the instruments they travelled with.</figcaption>
+            </figure>
+            <div>
             <h2>Skills</h2>
             <dl class="skill-list">
                 <div><dt>AI and LLM</dt><dd>AI agents, Snowflake Cortex, RAG patterns, LLM-grounded analytics</dd></div>
@@ -281,6 +294,7 @@ button { font: inherit; color: inherit; }
                         </ul>
                     </div>
                 </div>
+            </div>
         </div>
     </section>
 
@@ -300,6 +314,7 @@ button { font: inherit; color: inherit; }
 </main>
 
 <footer class="contact" id="contact">
+    <img class="hands" src="assets/art/creation-of-adam.webp" width="1480" height="420" loading="lazy" alt="Two hands reaching toward each other, from Michelangelo’s Creation of Adam">
     <div class="wrap">
         <h2>Get in touch</h2>
         <p>Hiring for a forward deployed or solutions role? Send me an email.</p>
@@ -313,6 +328,7 @@ button { font: inherit; color: inherit; }
             <li><a href="https://github.com/tzdwekat">GitHub</a></li>
             <li><a href="https://www.youtube.com/@tariqthinks">YouTube</a></li>
         </ul>
+        <small>Paintings: Raphael, The School of Athens, 1509–1511. Holbein, The Ambassadors, 1533. Michelangelo, The Creation of Adam, about 1511. All public domain, via Wikimedia Commons.</small>
         <small>© 2026 Tariq Dwekat</small>
     </div>
 </footer>
@@ -331,10 +347,14 @@ const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
     const title = document.getElementById('hallTitle');
     const plinth = hall.querySelector('.plinth');
 
-    const HALF = 3, SPRING = 3.1, BAY = 2, BAYS = 6, END = BAY * BAYS;
-    const FRAME_H = 2.6, FRAME_Y = 2.35, NEAR = 0.2;
+    const HALF = 3, SPRING = 3.1, BAY = 2, BAYS = 8, END = BAY * BAYS;
+    const FRAME_H = 1.9, FRAME_Y = 1.1, EASEL = END - 2.5, NEAR = 0.2;
+    const CROWN = SPRING + HALF, FRESCO_BASE = 1.87;
     const DARK = [12, 20, 26], LIT = [205, 203, 188];
-    let w, h, f, horizon, endZ, shadeH;
+    let w, h, f, horizon, startHorizon, endHorizon, endZ, shadeH;
+    const fresco = new Image();
+    fresco.onload = () => wake();
+    fresco.src = 'assets/art/school-of-athens.webp';
     let walk = 0, targetWalk = 0, sway = 0, targetSway = 0, frame = 0;
     const cam = { x: 0, y: 1.95, z: 0 };
 
@@ -419,7 +439,7 @@ const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
             }
         }
         // Coffered vault
-        const steps = 24;
+        const far = zm - cam.z > 8, steps = far ? 14 : 24;
         for (let k = 0; k < steps; k++) {
             const a = k / steps * Math.PI, b = (k + 1) / steps * Math.PI, m = (a + b) / 2;
             fill([vault(a, z1), vault(b, z1), vault(b, z2), vault(a, z2)], tone(zm, 0.6 + 0.25 * Math.cos(m - 0.5)));
@@ -430,7 +450,7 @@ const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
             for (let q = 0; q < rows; q++) {
                 const za = start + q * depth;
                 if (za <= cam.z + NEAR + 0.25) continue;
-                [[0.13, 0.42], [0.24, 0.27], [0.34, 0.5]].forEach(([inset, shade]) => {
+                (far ? [[0.13, 0.42], [0.3, 0.4]] : [[0.13, 0.42], [0.24, 0.27], [0.34, 0.5]]).forEach(([inset, shade]) => {
                     const t1 = a + span * inset, t2 = a + span * (1 - inset), y1 = za + depth * inset, y2 = za + depth * (1 - inset);
                     const tm = (t1 + t2) / 2;
                     fill([vault(t1, y1), vault(tm, y1), vault(t2, y1), vault(t2, y2), vault(tm, y2), vault(t1, y2)], tone(zm, shade), inkAt(zm));
@@ -471,38 +491,66 @@ const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
         }
     }
 
+    // Raphael's fresco fills the lunette; its painted arch follows the vault.
     function farWall() {
-        const unit = f / (END - cam.z);
-        const [mx, my] = project(0, FRAME_Y + 0.1, END);
-        const glow = ctx.createRadialGradient(mx, my, 0, mx, my, 3.9 * unit);
-        glow.addColorStop(0, '#d9d7c8');
-        glow.addColorStop(0.5, '#b4b4a8');
-        glow.addColorStop(1, '#5d6868');
-        path(OUTER.map(([x, y]) => project(x, y, END)), true);
-        ctx.fillStyle = glow;
-        ctx.fill();
-        // Circle and square: the drawing-board geometry of the period
-        ctx.strokeStyle = 'rgb(26 36 41 / 0.42)';
-        ctx.lineWidth = 0.9;
-        for (const r of [2, 1.93]) { ctx.beginPath(); ctx.arc(mx, my, r * unit, 0, 7); ctx.stroke(); }
-        const q = 1.72, cy = FRAME_Y + 0.1;
-        path([project(-q, cy - q, END), project(q, cy - q, END), project(q, cy + q, END), project(-q, cy + q, END)], true);
-        ctx.stroke();
-        const faint = 'rgb(26 36 41 / 0.2)';
-        for (const [a, b, c, d] of [[-q, -q, q, q], [-q, q, q, -q], [0, -2.2, 0, 2.6], [-2.4, 0, 2.4, 0]]) {
-            line([project(a, cy + b, END), project(c, cy + d, END)], faint);
+        const at = (x, y) => project(x, y, END);
+        fill(OUTER.map(([x, y]) => at(x, y)), tone(END, 0.8));
+        if (fresco.complete && fresco.naturalWidth) {
+            const [x1, y1] = at(-HALF, CROWN), [x2, y2] = at(HALF, FRESCO_BASE);
+            ctx.save();
+            path(OUTER.map(([x, y]) => at(x, y)), true);
+            ctx.clip();
+            ctx.drawImage(fresco, x1, y1, x2 - x1, y2 - y1);
+            ctx.restore();
         }
+        const ink = 'rgb(26 36 41 / 0.55)';
+        const block = (x1, x2, y1, y2, shade) => fill([at(x1, y1), at(x1, y2), at(x2, y2), at(x2, y1)], tone(END, shade), ink);
+        block(-HALF, HALF, 0, FRESCO_BASE - 0.1, 0.8);
+        for (const x of [-2.25, -0.75, 0.75, 2.25]) {
+            block(x - 0.6, x + 0.6, 0.4, 1.5, 0.7);
+            block(x - 0.5, x + 0.5, 0.5, 1.4, 0.88);
+        }
+        block(-HALF, HALF, FRESCO_BASE - 0.14, FRESCO_BASE, 1.15);
+        block(-HALF, HALF, 0, 0.22, 0.95);
+        // Side piers
+        for (const s of [-1, 1]) {
+            block(s * 2.42, s * HALF, 0, 2.5, 0.92);
+            block(s * 2.36, s * HALF, 2.5, 2.62, 1.2);
+            block(s * 2.54, s * 2.9, 0.4, 2.3, 0.8);
+        }
+    }
+
+    function easel() {
+        const at = (x, y, z = EASEL) => project(x, y, z);
+        const s = f / (EASEL - cam.z), wood = '#2a201a', edge = 'rgb(200 167 105 / 0.45)';
+        const [sx, sy] = at(0, 0);
+        const pool = ctx.createRadialGradient(0, 0, 0, 0, 0, 1.25 * s);
+        pool.addColorStop(0, 'rgb(8 12 15 / 0.6)');
+        pool.addColorStop(1, 'rgb(8 12 15 / 0)');
+        ctx.save();
+        ctx.translate(sx, sy);
+        ctx.scale(1, 0.16);
+        ctx.fillStyle = pool;
+        ctx.fillRect(-1.3 * s, -1.3 * s, 2.6 * s, 2.6 * s);
+        ctx.restore();
+        const leg = (x1, y1, x2, y2, t, z) => fill([at(x1 - t, y1, z), at(x1 + t, y1, z), at(x2 + t, y2, z), at(x2 - t, y2, z)], wood, edge);
+        leg(0, 0, 0, 2.2, 0.03, EASEL + 0.4);
+        leg(-0.72, 0, -0.12, 2.28, 0.035);
+        leg(0.72, 0, 0.12, 2.28, 0.035);
+        fill([at(-0.95, 0.07), at(-0.95, 0.15), at(0.95, 0.15), at(0.95, 0.07)], wood, edge);
     }
 
     function draw() {
         cam.z = walk * endZ;
         cam.x = sway * 0.4;
+        horizon = startHorizon + (endHorizon - startHorizon) * walk;
         ctx.fillStyle = `rgb(${DARK})`;
         ctx.fillRect(0, 0, w, h);
         farWall();
         for (let i = BAYS - 1; i >= 0; i--) { bay(i); rib(i * BAY); }
+        easel();
 
-        const s = f / (END - cam.z), [px, py] = project(0, FRAME_Y, END), k = FRAME_H * s / 500;
+        const s = f / (EASEL - cam.z), [px, py] = project(0, FRAME_Y, EASEL), k = FRAME_H * s / 500;
         portrait.style.transform = `translate(${px - 200 * k}px, ${py - 250 * k}px) scale(${k})`;
         const gone = clamp(walk / 0.42, 0, 1);
         // Shadow under the name, lifting as it leaves
@@ -541,10 +589,13 @@ const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
         ctx.lineJoin = 'round';
         const open = h - plinth.offsetHeight;
         f = Math.min(h * 0.95, w * 1.5);
-        // Stop where the portrait fills the space between header and plinth.
-        const scale = Math.min(open * 0.74 / FRAME_H, w * 0.76 / (FRAME_H * 0.8));
-        endZ = END - f / scale;
-        horizon = Math.min(open * 0.68, open * 0.55 + (FRAME_Y - cam.y) * scale);
+        // Stop at the nearest point where the fresco and the easel both fit.
+        const room = open - 56 - Math.min(24, open * 0.04);
+        let gap = 5;
+        while (gap < END && (CROWN - cam.y) * f / gap + cam.y * f / (gap - 2.5) > room) gap += 0.02;
+        endZ = END - gap;
+        startHorizon = open * 0.68;
+        endHorizon = 56 + open * 0.015 + (CROWN - cam.y) * f / gap;
         shadeH = (title.offsetTop + title.offsetHeight) * 1.55;
         readScroll();
         draw();
