@@ -1,31 +1,27 @@
 ---
 name: Tariq Dwekat portfolio
 colors:
-  lapis: "#1b2f7a"
-  lapis-deep: "#101c4f"
-  gold: "#eebc4b"
-  gold-deep: "#a86f12"
-  vermilion: "#a32a1c"
-  verdigris: "#0f5a50"
-  ochre: "#e3a636"
-  plum: "#54204a"
-  marble: "#e4eaf1"
-  ink: "#171a33"
-  pale: "#f3f6fb"
+  night: "#10191f"
+  night-raised: "#18242b"
+  chalk: "#e6e9e4"
+  chalk-dim: "#a9b5b6"
+  paper: "#e7eaea"
+  ink: "#1a2429"
+  ink-dim: "#4d5b61"
+  rule: "#b9c2c4"
+  gilt: "#c8a769"
 typography:
-  display: Alegreya (variable, self-hosted)
-  body: Alegreya Sans (400 and 700, self-hosted)
+  family: EB Garamond (variable, self-hosted), after Claude Garamont's 16th-century types
 ---
 
 # Design
 
-A Renaissance palazzo the visitor walks through, in fresco pigments rather than parchment.
+A Renaissance engineer's world drawn as fine engraving: a shadowed vaulted hall, then machine studies on cool grey paper.
 
-- **The hall:** a canvas drawn in one-point perspective by projecting real 3D points. Scrolling walks the visitor to the portrait, and the pointer shifts the viewpoint slightly. The pitch, resume and email stay on screen throughout.
-- **The machines:** each job has its own colour field and an inked SVG machine that explains one result from that job: a gear train, an armillary sphere, an aqueduct and a self-turning hourglass. They run with scrolling and spin when pressed. A new job needs a new machine and a new colour.
-- **Skills:** glazed terracotta roundels with fruit garlands, after the guild emblems of Florence.
-- **Videos:** gold frames on red damask. **Contact:** a letter with a wax seal that copies the email address.
-- **Type:** Alegreya for headings and machine captions, Alegreya Sans for everything read at length.
-- **Copy:** plain modern English. The theme lives in the pictures, never in mock-antique wording.
-- **Motion:** with reduced motion set, the hall is one still screen and machines move only in single steps when pressed.
-- **Avoid:** cream parchment, distressed textures, real paintings as decoration, and altering the portrait beyond framing it.
+- **The hall:** a canvas in one-point perspective, built by projecting real 3D points. Light grows toward the far wall, so scrolling walks the visitor from shadow to the portrait. The circle and square behind it are drawing-board geometry. The pitch, resume and email stay on screen throughout.
+- **The machines:** each job has one ink engraving that explains a result from that job: a gear train, an armillary sphere, an aqueduct and a self-turning hourglass. Thin outlines, parallel-line shading on the lower right, faint construction lines, and at most one touch of gilt. They move with scrolling and turn when pressed.
+- **Colour:** near-monochrome. The portrait is the only full-colour element at the top of the page. Gilt is for small details, never for text or large areas.
+- **Type:** one family at regular weight. Hierarchy comes from size, and semibold is only for key results in the job lists.
+- **Copy:** plain modern English, never mock-antique wording.
+- **Motion:** slow and weighted. With reduced motion set, the hall is one still screen and machines move only in single steps when pressed.
+- **Avoid:** flat bright fills, thick outlines, ribbons, badges, seals, patterned borders, cream parchment, and altering the portrait beyond framing it.
