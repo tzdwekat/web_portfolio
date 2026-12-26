@@ -18,10 +18,12 @@ typography:
 
 A Renaissance engineer's world drawn as fine engraving: a shadowed vaulted hall, then machine studies on cool grey paper.
 
-- **The hall:** a canvas in one-point perspective, built by projecting real 3D points. Light grows toward the far wall, so scrolling walks the visitor from shadow to Raphael's School of Athens, which fills the end of the vault. The portrait stands on an easel in front, placed so it covers only the painted steps. The pitch, resume and email stay on screen throughout.
-- **The paintings:** real works of the period, shown unaltered apart from cropping, and only where they mean something. Raphael's gathering of thinkers ends the hall, Holbein's two envoys with their instruments sit beside skills, and Michelangelo's reaching hands open contact. Files are in `assets/art`, public domain, credited in the footer. Do not add paintings as filler.
+- **Paintings are reference only:** Renaissance paintings inform composition, architecture and objects. Never place a painting, or a crop or filtered copy of one, on the site. Everything is drawn in code.
+- **The hall (after Raphael's School of Athens):** a canvas in one-point perspective, built by projecting real 3D points. Coffered vault, steps to a dais, a great arch with a key pattern, an open court, then a second vault and the sky. The portrait stands on an easel where the painting puts its two central figures, with the far arch behind it as a halo. Scrolling walks from shadow to that light. The pitch, resume and email stay on screen throughout.
+- **The instruments (after Holbein's Ambassadors):** an engraved table of globes, sundials, quadrant, book, dividers and lute beside skills.
+- **The construction drawing:** the hall reduced to arches, sight lines and one vanishing point, in chalk line beside contact.
 - **The machines:** each job has one ink engraving that explains a result from that job: a gear train, an armillary sphere, an aqueduct and a self-turning hourglass. Thin outlines, parallel-line shading on the lower right, faint construction lines, and at most one touch of gilt. They move with scrolling and turn when pressed.
-- **Colour:** near-monochrome everywhere except the paintings, the portrait and video thumbnails, so those carry all the colour. Gilt is for small details, never for text or large areas.
+- **Colour:** near-monochrome. The hall alone carries a muted fresco palette: clay, cream and slate paving and a pale blue sky. The portrait stays the strongest colour on screen. Gilt is for small details, never for text or large areas.
 - **Type:** one family at regular weight. Hierarchy comes from size, and semibold is only for key results in the job lists.
 - **Copy:** plain modern English, never mock-antique wording.
 - **Motion:** slow and weighted. With reduced motion set, the hall is one still screen and machines move only in single steps when pressed.
